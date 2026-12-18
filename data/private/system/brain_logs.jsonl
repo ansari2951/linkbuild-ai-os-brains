@@ -222,3 +222,8 @@
 {"timestamp": "2026-12-18T12:16:35.073198+00:00", "event": "SYSTEM_STATUS_CHECK", "details": {"available_agents": 13, "total_agents": 13}}
 {"timestamp": "2026-12-18T12:16:37.741329+00:00", "event": "SYSTEM_STATUS_CHECK", "details": {"available_agents": 13, "total_agents": 13}}
 {"timestamp": "2026-12-18T12:16:37.743196+00:00", "event": "SYSTEM_STATUS_CHECK", "details": {"available_agents": 13, "total_agents": 13}}
+{"timestamp": "2026-12-18T21:43:58.412466+00:00", "event": "SYSTEM_STATUS_CHECK", "details": {"available_agents": 13, "total_agents": 13}}
+{"timestamp": "2026-12-18T21:43:58.412746+00:00", "event": "SYSTEM_STATUS_CHECK", "details": {"available_agents": 13, "total_agents": 13}}
+{"timestamp": "2026-12-18T21:44:03.072857+00:00", "event": "SYSTEM_STATUS_CHECK", "details": {"available_agents": 13, "total_agents": 13}}
+{"timestamp": "2026-12-18T21:44:06.298750+00:00", "event": "SYSTEM_STATUS_CHECK", "details": {"available_agents": 13, "total_agents": 13}}
+{"timestamp": "2026-12-18T21:44:06.302173+00:00", "event": "SYSTEM_STATUS_CHECK", "details": {"available_agents": 13, "total_agents": 13}}

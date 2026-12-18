@@ -3,6 +3,6 @@
     "frequency": "interval",
     "interval_hours": 6,
     "run_at": "02:00",
-    "last_run": "2026-12-18T12:16:37",
-    "next_run": "2026-12-18T18:16:37"
+    "last_run": "2026-12-18T21:44:06",
+    "next_run": "2026-12-19T03:44:06"
 }
