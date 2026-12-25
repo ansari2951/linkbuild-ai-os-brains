@@ -370,3 +370,9 @@
 {"run_id": "e9ded755-77ff-4832-ad6f-a78cda4eade1", "event": "PIPELINE_STARTED", "status": "RUNNING", "started_at": "2026-12-25T13:21:27"}
 {"run_id": "e9ded755-77ff-4832-ad6f-a78cda4eade1", "event": "PIPELINE_COMPLETED", "details": {"websites": ["https://example.com"], "completed": 12, "failed": 0}, "timestamp": "2026-12-25T13:21:30"}
 {"run_id": "e9ded755-77ff-4832-ad6f-a78cda4eade1", "event": "PIPELINE_FINISHED", "status": "COMPLETED", "summary": {"websites": ["https://example.com"], "completed": 12, "failed": 0}, "finished_at": "2026-12-25T13:21:30"}
+{"run_id": "a96fd01c-40fb-4488-a2f0-15d7ba90a688", "event": "PIPELINE_STARTED", "status": "RUNNING", "started_at": "2026-12-25T22:37:05"}
+{"run_id": "a96fd01c-40fb-4488-a2f0-15d7ba90a688", "event": "PIPELINE_COMPLETED", "details": {"websites": ["https://example.com"], "completed": 12, "failed": 0}, "timestamp": "2026-12-25T22:37:08"}
+{"run_id": "a96fd01c-40fb-4488-a2f0-15d7ba90a688", "event": "PIPELINE_FINISHED", "status": "COMPLETED", "summary": {"websites": ["https://example.com"], "completed": 12, "failed": 0}, "finished_at": "2026-12-25T22:37:08"}
+{"run_id": "2953bf34-320c-42f6-9264-8eb1025714f6", "event": "PIPELINE_STARTED", "status": "RUNNING", "started_at": "2026-12-25T22:37:09"}
+{"run_id": "2953bf34-320c-42f6-9264-8eb1025714f6", "event": "PIPELINE_COMPLETED", "details": {"websites": ["https://example.com"], "completed": 12, "failed": 0}, "timestamp": "2026-12-25T22:37:12"}
+{"run_id": "2953bf34-320c-42f6-9264-8eb1025714f6", "event": "PIPELINE_FINISHED", "status": "COMPLETED", "summary": {"websites": ["https://example.com"], "completed": 12, "failed": 0}, "finished_at": "2026-12-25T22:37:12"}
