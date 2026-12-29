@@ -1,3 +1,3 @@
 ﻿cls,fcp_ms,field_cls,field_inp,field_lcp,interactive_ms,lcp_ms,note,origin_field_metrics,performance_score,speed_index_ms,strategy,tbt_ms,url
-0.0,35.8,,,,36.56,36.56,"Estimated via direct HTTP response timing (TTFB: 35.8ms, Total: 36.56ms, Size: 577B)",False,0.95,36.56,mobile,0.0,https://example.com
-0.0,33.49,,,,34.24,34.24,"Estimated via direct HTTP response timing (TTFB: 33.49ms, Total: 34.24ms, Size: 577B)",False,0.95,34.24,desktop,0.0,https://example.com
+0.0,19.06,,,,19.65,19.65,"Estimated via direct HTTP response timing (TTFB: 19.06ms, Total: 19.65ms, Size: 577B)",False,0.95,19.65,mobile,0.0,https://example.com
+0.0,26.09,,,,26.68,26.68,"Estimated via direct HTTP response timing (TTFB: 26.09ms, Total: 26.68ms, Size: 577B)",False,0.95,26.68,desktop,0.0,https://example.com
